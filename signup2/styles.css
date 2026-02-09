@@ -14,7 +14,6 @@ body {
   height: 100vh;
 }
 
-/* LEFT SIDE */
 
 .left {
   flex: 1;
@@ -44,7 +43,6 @@ body {
   font-size: 12px;
 }
 
-/* RIGHT SIDE */
 
 .right {
   flex: 2;
@@ -64,7 +62,7 @@ body {
   font-size: 18px;
 }
 
-/* FORM */
+
 
 form {
   background: white;
@@ -101,7 +99,7 @@ input:focus {
   border-color: #596d48;
 }
 
-/* ACTIONS */
+
 
 .actions {
   padding: 30px 40px;
