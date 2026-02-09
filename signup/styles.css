@@ -1,0 +1,38 @@
+body {
+  background-color: powderblue;
+} 
+
+.pic {
+    justify-content: left;
+    object-fit: contain;
+    height: max-content;
+
+}
+
+.flex-container {
+  display: flex;
+  background-color: aliceblue;
+}
+
+.form-example1 {
+  flex: 1;
+}
+
+.form-example {
+  flex: 2; 
+}
+
+.form-example {
+  margin-bottom: 15px; 
+}
+
+.form-example label {
+  display: block; /* Makes the label a block-level element, forcing the input below it */
+  margin-bottom: 5px; /* Adds space between the label and the input */
+}
+
+.form-example input {
+  display: block; /* Ensures the input takes up its own line and full width for consistency */
+  width: 100%; /* Optional: Makes inputs the same width */
+  box-sizing: border-box; /* Optional: Ensures padding/border are included in the width calculation */
+}

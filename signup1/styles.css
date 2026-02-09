@@ -1,0 +1,46 @@
+body {
+  background-color: powderblue;
+}
+
+.flex-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  background-color: aliceblue;
+  padding: 20px;
+}
+
+.pic {
+  width: 300px;
+  object-fit: contain;
+
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-example {
+  margin-bottom: 15px;
+}
+
+.form-example label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-example input {
+  width: 100%;
+  box-sizing: border-box;
+}
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 20px;
+}
+
+/* Make submit button span both columns */
+form input[type="submit"] {
+  grid-column: span 2;
+}
